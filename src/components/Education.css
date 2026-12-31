@@ -1,0 +1,34 @@
+.info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.info-card + .info-card {
+  margin-top: 1rem;
+}
+
+.info-icon {
+  flex-shrink: 0;
+  color: #a78bfa;
+}
+
+.info-title {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+
+.info-text {
+  color: var(--color-muted);
+}
+
+.info-score {
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .info-card {
+    flex-direction: column;
+  }
+}

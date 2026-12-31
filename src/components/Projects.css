@@ -1,0 +1,64 @@
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  border-top: 3px solid var(--color-purple);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(124, 58, 237, 0.25);
+}
+
+.project-title {
+  font-size: 1.35rem;
+}
+
+.project-type {
+  color: #60a5fa;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-top: 0.35rem;
+}
+
+.project-description {
+  color: var(--color-muted);
+  margin-top: 0.75rem;
+}
+
+.project-features {
+  margin-top: 1.25rem;
+}
+
+.project-features summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #c4b5fd;
+}
+
+.project-features ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin-top: 0.75rem;
+  color: var(--color-muted);
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
