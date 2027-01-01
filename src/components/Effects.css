@@ -1,0 +1,7 @@
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.6s, transform 0.6s; }
+.reveal.visible { opacity: 1; transform: none; }
+.to-top { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 9; width: 46px; height: 46px; display: grid;
+  place-items: center; border: none; border-radius: 50%; color: #fff; background: var(--gradient-button); }
+.card { background: rgba(25, 21, 58, 0.65); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.gradient-text, .btn-primary { background-size: 200% 200%; animation: shift 6s ease-in-out infinite alternate; }
+@keyframes shift { to { background-position: 100% 100%; } }

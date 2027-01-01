@@ -32,3 +32,10 @@
     flex-direction: column;
   }
 }
+.timeline { list-style: none; position: relative; display: grid; gap: 1.5rem; }
+.timeline::before { content: ""; position: absolute; left: 21px; top: 0; bottom: 0; width: 2px; background: var(--gradient-accent); }
+.timeline-item { position: relative; padding-left: 64px; }
+.timeline-dot { position: absolute; left: 0; top: 1.25rem; width: 44px; height: 44px; display: grid; place-items: center;
+  border-radius: 50%; background: var(--gradient-button); box-shadow: 0 0 0 5px var(--color-bg); }
+.timeline-year { color: #60a5fa; font-weight: 600; font-size: 0.875rem; margin-bottom: 0.25rem; }
+@media (max-width: 480px) { .timeline-item { padding-left: 56px; } }

@@ -12,35 +12,21 @@ export const personalInfo = {
 };
 
 export const navLinks = [
+  { label: "Home", id: "home" },
   { label: "About", id: "about" },
   { label: "Skills", id: "skills" },
   { label: "Projects", id: "projects" },
   { label: "Education", id: "education" },
+  { label: "Certifications", id: "certifications" },
   { label: "Contact", id: "contact" },
 ];
 
 export const skillGroups = [
-  { title: "Frontend", skills: ["React.js", "JavaScript", "HTML5", "CSS3"] },
-  { title: "APIs and architecture", skills: ["REST APIs", "Microservices"] },
-  {
-    title: "Backend",
-    skills: [
-      "Core Java",
-      "OOP",
-      "Collections",
-      "Exception Handling",
-      "Multithreading",
-      "Stream API",
-      "Spring Boot",
-      "Spring MVC",
-      "Spring Data JPA",
-      "Hibernate",
-      "Servlet",
-      "JSP",
-    ],
-  },
-    { title: "Database", skills: ["MySQL", "SQL"] },
-  { title: "Tools", skills: ["Git", "GitHub", "Postman", "Eclipse IDE"] },
+  { title: "Programming", skills: ["Java", "JavaScript"] },
+  { title: "Backend", skills: ["Spring Boot", "Hibernate", "JPA", "JDBC", "REST APIs"] },
+  { title: "Frontend", skills: ["HTML5", "CSS3", "React.js", "Bootstrap"] },
+  { title: "Database", skills: ["MySQL", "Oracle Database", "SQL"] },
+  { title: "Tools", skills: ["Git", "GitHub", "Eclipse", "VS Code", "IntelliJ IDEA"] },
 ];
 
 export const softSkills = [
@@ -109,9 +95,31 @@ export const projects = [
 export const education = [
   {
     degree: "Master of Computer Applications (MCA)",
-    institution: "Awadhesh Pratap Singh University, Rewa",
-    period: "2023 – 2025",
+    school: "",
+    board: "Awadhesh Pratap Singh University, Rewa",
+    year: "2023 – 2025",
     score: "CGPA: 8.37",
+  },
+  {
+        degree: "Bachelor of Science (B.Sc.) in Computer Science",
+    school: "Govt. M.S. Golwalkar College, Rewa",
+    board: "Awadhesh Pratap Singh University, Rewa",
+    year: "2023",
+    score: "60.73% (1002/1650), First Division",
+  },
+  {
+    degree: "Class 12th (Higher Secondary)",
+    school: "Saraswati H.S. School, Lalgaon, Rewa",
+    board: "Board of Secondary Education, Madhya Pradesh",
+    year: "2020",
+    score: "72.80% (364/500), First Division",
+  },
+  {
+    degree: "Class 10th (High School)",
+    school: "Saraswati H.S. School, Lalgaon, Rewa",
+    board: "Board of Secondary Education, Madhya Pradesh",
+    year: "2018",
+    score: "72.00% (360/500), First Division",
   },
 ];
 
